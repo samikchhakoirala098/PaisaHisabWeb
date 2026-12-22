@@ -3,7 +3,7 @@ import { InjectModel } from '@nestjs/mongoose';
 import { hash } from 'bcryptjs';
 import { Model } from 'mongoose';
 import { CreateUserDto } from './dto/create-user.dto.js';
-import { User } from './schemas/user.schema.js';
+import { User } from './entities/user.entity.js';
 
 @Injectable()
 export class UsersService {
